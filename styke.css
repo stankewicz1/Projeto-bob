@@ -1,0 +1,12 @@
+body{
+      background-image: url(img/img2.png);
+      background-size: cover;
+      background-repeat:no-repeat; 
+    } 
+		
+    .birulaibe{ 
+      color: hotpink;  
+      text-align: right;
+      font-size: 46px;
+      
+    } 
